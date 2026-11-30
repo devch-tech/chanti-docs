@@ -6,7 +6,7 @@
   <a href="https://github.com/devch-tech/chanti-docs/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/devch-tech/chanti-docs?style=flat-square&label=%E2%AD%90%20STARS&labelColor=black&color=e3b341"></a>
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/LICENCIA-MIT-44cc11?style=flat-square&labelColor=black"></a>
   <img alt="Idioma español" src="https://img.shields.io/badge/IDIOMA-ESPA%C3%91OL-e05d44?style=flat-square&labelColor=black">
-  <img alt="26 guías" src="https://img.shields.io/badge/GU%C3%8DAS-26-0a84ff?style=flat-square&labelColor=black">
+  <img alt="27 guías" src="https://img.shields.io/badge/GU%C3%8DAS-27-0a84ff?style=flat-square&labelColor=black">
   <img alt="6 categorías" src="https://img.shields.io/badge/CATEGOR%C3%8DAS-6-fe7d37?style=flat-square&labelColor=black">
 </p>
 
@@ -42,6 +42,7 @@
 | [Spec Kit · Reto 25 días, día 1](claude-code/guia-spec-kit-dia-1.pdf) | Spec-Driven Development: del prompt suelto a tu primera especificación formal |
 | [7 herramientas para exprimir Claude Code](claude-code/guia-7-herramientas-claude-code.pdf) | cmux, Linear, Playwright, CodeRabbit/Greptile, Mobbin, fal.ai/Higgsfield y VPS + Hermes: qué hace cada una, cómo instalarla y qué pedirle a Claude |
 | [Arregla tu wifi lento con Claude Code](claude-code/guia-arregla-tu-wifi-claude-code.pdf) | El prompt completo para que Claude Code revise tu router, qué preparar antes, qué revisar antes de aceptar los cambios y cómo deshacerlos |
+| [Enseña a un modelo abierto a trabajar como Claude](claude-code/guia-ensena-modelo-abierto-skill-distill.pdf) | Cómo funciona skill-distill, cómo instalar Claude Code, tmux, Ollama u omp y cómo convertir una sesión de Claude en una skill para DeepSeek, Qwen u otro modelo abierto |
 
 ## 💻 Desarrollo
 
