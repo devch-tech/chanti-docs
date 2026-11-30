@@ -6,7 +6,7 @@
   <a href="https://github.com/devch-tech/chanti-docs/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/devch-tech/chanti-docs?style=flat-square&label=%E2%AD%90%20STARS&labelColor=black&color=e3b341"></a>
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/LICENCIA-MIT-44cc11?style=flat-square&labelColor=black"></a>
   <img alt="Idioma español" src="https://img.shields.io/badge/IDIOMA-ESPA%C3%91OL-e05d44?style=flat-square&labelColor=black">
-  <img alt="25 guías" src="https://img.shields.io/badge/GU%C3%8DAS-25-0a84ff?style=flat-square&labelColor=black">
+  <img alt="26 guías" src="https://img.shields.io/badge/GU%C3%8DAS-26-0a84ff?style=flat-square&labelColor=black">
   <img alt="6 categorías" src="https://img.shields.io/badge/CATEGOR%C3%8DAS-6-fe7d37?style=flat-square&labelColor=black">
 </p>
 
@@ -50,6 +50,7 @@
 | [Guía completa de microservicios](desarrollo/guia-microservicios.pdf) | De la teoría a la práctica con Java 21, Spring Boot, WebClient y Spring Cloud (77 páginas) |
 | [IA + Sourcegraph: programa más rápido sin volverte peor programador](desarrollo/guia-ia-y-sourcegraph.pdf) | Mi protocolo para revisar el código que da la IA y cómo entender proyectos que no conoces |
 | [3 tareas que puedes automatizar hoy](desarrollo/guia-3-tareas-automatizar-programador.pdf) | Code review, documentación y tests con IA, paso a paso |
+| [Arquitectura serverless](desarrollo/guia-serverless.pdf) | Cómo funciona (API Gateway, Lambda, S3, colas y cron), cold start y límites, implementación paso a paso con AWS SAM y recursos para seguir aprendiendo |
 
 ## 🎬 Contenido y redes
 
